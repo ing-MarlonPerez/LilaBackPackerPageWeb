@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinos — Lila BackPacker</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #173124; color: #fff; min-height: 100vh; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 80px 24px; }
+    .back { display: inline-flex; align-items: center; gap: 8px; color: #b0cdbb; text-decoration: none; font-size: 14px; margin-bottom: 32px; font-weight: 500; transition: color 0.2s; }
+    .back:hover { color: #fff; }
+    h1 { font-family: 'Space Grotesk', sans-serif; font-size: 48px; font-weight: 700; margin-bottom: 16px; letter-spacing: -1px; }
+    .subtitle { color: #b0cdbb; font-size: 18px; margin-bottom: 40px; }
+    .destinations { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .dest-card { background: #2d4739; border-radius: 16px; overflow: hidden; border: 1px solid #3d5749; transition: border-color 0.2s; }
+    .dest-card:hover { border-color: #b0cdbb; }
+    .dest-card img { width: 100%; height: 180px; object-fit: cover; }
+    .dest-card .info { padding: 20px; }
+    .dest-card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 20px; margin-bottom: 8px; color: #b0cdbb; }
+    .dest-card p { color: #98b5a3; font-size: 14px; line-height: 1.6; }
+    .dest-card .tags { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+    .dest-card .tag { font-size: 11px; padding: 4px 10px; background: #173124; color: #698a78; border-radius: 20px; }
+    footer { text-align: center; padding: 40px 24px; border-top: 1px solid #2d4739; margin-top: 80px; font-size: 13px; color: #698a78; }
+    footer a { color: #b0cdbb; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="/" class="back">← Volver al Inicio</a>
+    <h1>Todos los Destinos</h1>
+    <p class="subtitle">Explora cada rincón de los Andes y la Patagonia con los precios más bajos de mochilero.</p>
+    <div class="destinations">
+      <div class="dest-card">
+        <img src="/img/route-1.jpeg" alt="Cotopaxi & Quilotoa" />
+        <div class="info">
+          <h3>Cotopaxi & Quilotoa</h3>
+          <p>El clásico ecuatoriano. Cráter turquesa, páramo andino y el majestuoso Cotopaxi de fondo.</p>
+          <div class="tags"><span class="tag">3 días</span><span class="tag">Desde $85</span><span class="tag">Ecuador</span></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="/img/route-2.jpeg" alt="Chimborazo" />
+        <div class="info">
+          <h3>Expedición Chimborazo</h3>
+          <p>El techo del Ecuador. Cinco días entre vicuñas, glaciares y el punto más cercano al sol.</p>
+          <div class="tags"><span class="tag">5 días</span><span class="tag">Desde $135</span><span class="tag">Ecuador</span></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="/img/route-3.jpeg" alt="Patagonia" />
+        <div class="info">
+          <h3>W-Trek Torres del Paine</h3>
+          <p>La ruta más emblemática de Sudamérica. Siete días de glaciares, lagos turquesa y cumbres de granito.</p>
+          <div class="tags"><span class="tag">7 días</span><span class="tag">Desde $240</span><span class="tag">Chile</span></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="/img/route-4.jpeg" alt="El Cajas" />
+        <div class="info">
+          <h3>Parque Nacional El Cajas</h3>
+          <p>Lagunas altoandinas a 40 minutos de Cuenca. Ideal para iniciarse en el senderismo de altura.</p>
+          <div class="tags"><span class="tag">2 días</span><span class="tag">Desde $45</span><span class="tag">Ecuador</span></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="/img/route-5.jpeg" alt="Baños" />
+        <div class="info">
+          <h3>Baños de Agua Santa Extremo</h3>
+          <p>Rafting, ciclismo de cascadas y canopy. La capital de aventura con sabor a melcocha.</p>
+          <div class="tags"><span class="tag">3 días</span><span class="tag">Desde $60</span><span class="tag">Ecuador</span></div>
+        </div>
+      </div>
+      <div class="dest-card">
+        <img src="/img/route-6.jpeg" alt="Mindo" />
+        <div class="info">
+          <h3>Mindo Bosque Nublado</h3>
+          <p>Biodiversidad pura. Tucanes, mariposas y cascadas en el corazón del Chocó Andino.</p>
+          <div class="tags"><span class="tag">2 días</span><span class="tag">Desde $40</span><span class="tag">Ecuador</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>© 2026 Lila BackPacker — <a href="/">Inicio</a></footer>
+</body>
+</html>

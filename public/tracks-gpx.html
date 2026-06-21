@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tracks GPX — Lila BackPacker</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #173124; color: #fff; min-height: 100vh; }
+    .container { max-width: 800px; margin: 0 auto; padding: 80px 24px; }
+    .back { display: inline-flex; align-items: center; gap: 8px; color: #b0cdbb; text-decoration: none; font-size: 14px; margin-bottom: 32px; font-weight: 500; transition: color 0.2s; }
+    .back:hover { color: #fff; }
+    h1 { font-family: 'Space Grotesk', sans-serif; font-size: 48px; font-weight: 700; margin-bottom: 16px; letter-spacing: -1px; }
+    .subtitle { color: #b0cdbb; font-size: 18px; margin-bottom: 40px; }
+    .tracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .track-card { background: #2d4739; padding: 28px; border-radius: 16px; border: 1px solid #3d5749; transition: border-color 0.2s; }
+    .track-card:hover { border-color: #b0cdbb; }
+    .track-card h2 { font-family: 'Space Grotesk', sans-serif; font-size: 20px; margin-bottom: 8px; color: #b0cdbb; }
+    .track-card .meta { font-size: 13px; color: #698a78; margin-bottom: 12px; }
+    .track-card p { color: #98b5a3; font-size: 14px; line-height: 1.6; margin-bottom: 16px; }
+    .track-card .download { display: inline-block; background: #173124; color: #b0cdbb; padding: 10px 20px; border-radius: 8px; font-size: 13px; font-weight: 600; text-decoration: none; transition: all 0.2s; }
+    .track-card .download:hover { background: #000; color: #fff; }
+    .note { background: #2d4739; padding: 20px 24px; border-radius: 12px; border-left: 4px solid #b0cdbb; margin-top: 48px; }
+    .note p { color: #98b5a3; font-size: 14px; line-height: 1.6; margin: 0; }
+    footer { text-align: center; padding: 40px 24px; border-top: 1px solid #2d4739; margin-top: 80px; font-size: 13px; color: #698a78; }
+    footer a { color: #b0cdbb; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="/" class="back">← Volver al Inicio</a>
+    <h1>Tracks GPX</h1>
+    <p class="subtitle">Archivos de navegación verificados por mochileros reales. Sin track, no hay ruta.</p>
+    <div class="tracks">
+      <div class="track-card">
+        <h2>Quilotoa Loop</h2>
+        <div class="meta">32 km • 3 días • Dificultad Media • Ecuador</div>
+        <p>Circuito completo del cráter del Quilotoa con descenso a la laguna y conexión al cañón del Toachi.</p>
+        <a href="#" class="download">⬇ Solicitar GPX (Miembros)</a>
+      </div>
+      <div class="track-card">
+        <h2>Chimborazo — Refugio Carrel</h2>
+        <div class="meta">18 km • 2 días • Dificultad Alta • Ecuador</div>
+        <p>Ascenso desde el parqueadero de Carrel hasta el refugio a 4,860m con ruta opcional a Whymper.</p>
+        <a href="#" class="download">⬇ Solicitar GPX (Miembros)</a>
+      </div>
+      <div class="track-card">
+        <h2>W-Trek Paine Completo</h2>
+        <div class="meta">76 km • 5-7 días • Dificultad Alta • Chile</div>
+        <p>Circuito clásico patagónico con waypoints de campamentos gratuitos CONAF y fuentes de agua.</p>
+        <a href="#" class="download">⬇ Solicitar GPX (Miembros)</a>
+      </div>
+      <div class="track-card">
+        <h2>El Cajas — Circuito Lagunas</h2>
+        <div class="meta">15 km • 2 días • Dificultad Baja • Ecuador</div>
+        <p>Recorrido circular por las lagunas Toreadora, Unidas y avistamiento de aves altoandinas.</p>
+        <a href="#" class="download">⬇ Solicitar GPX (Miembros)</a>
+      </div>
+    </div>
+    <div class="note">
+      <p>🔒 Los tracks GPX completos están disponibles exclusivamente para miembros registrados de Lila BackPacker. Únete gratis desde la página principal para acceder a coordenadas, waypoints de agua potable y zonas de acampada libre verificadas.</p>
+    </div>
+  </div>
+  <footer>© 2026 Lila BackPacker — <a href="/">Inicio</a></footer>
+</body>
+</html>
